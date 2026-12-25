@@ -1,0 +1,812 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>魔兽rpg酒馆不打烊_深夜地图攻略_酒馆社区资讯</title>
+<meta name="description" content="魔兽rpg酒馆不打烊，专注魔兽RPG地图评测、深夜开黑指南与酒馆社区资讯，涵盖防守、生存、塔防与怀旧经典地图。">
+<meta name="keywords" content="魔兽rpg酒馆不打烊,魔兽RPG地图,酒馆不打烊,深夜开黑,防守地图">
+<link rel="canonical" href="https://www.moshoujiuguan.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "魔兽rpg酒馆不打烊",
+  "url": "https://www.moshoujiuguan.example/",
+  "description": "魔兽rpg酒馆不打烊，专注魔兽RPG地图评测、深夜开黑指南与酒馆社区资讯。",
+  "inLanguage": "zh-CN"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "魔兽rpg酒馆不打烊",
+  "url": "https://www.moshoujiuguan.example/",
+  "description": "面向魔兽RPG玩家的深夜酒馆社区，提供地图推荐、攻略解析与开黑资讯。"
+}
+</script>
+<style>
+:root{
+  --brand:#7b3ff2;
+  --brand-deep:#4f1fb8;
+  --accent:#f2a33f;
+  --ink:#15131f;
+  --ink-soft:#3d384d;
+  --muted:#6f6884;
+  --line:#e5e1f0;
+  --surface:#ffffff;
+  --surface-alt:#f5f2fc;
+  --bg:#faf9fd;
+  --radius:18px;
+  --shadow:0 8px 28px rgba(75,45,150,.10);
+  --shadow-hover:0 16px 40px rgba(75,45,150,.18);
+  --maxw:1180px;
+  --font:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:var(--font);
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover{color:var(--accent);}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{
+  outline:3px solid var(--accent);
+  outline-offset:2px;
+  border-radius:6px;
+}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;letter-spacing:.01em;}
+h1{font-size:clamp(1.75rem,4.4vw,3rem);}
+h2{font-size:clamp(1.35rem,2.9vw,2rem);}
+h3{font-size:clamp(1.05rem,1.9vw,1.25rem);}
+p{margin:0 0 1em;}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:1000;}
+.skip:focus{left:8px;top:8px;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:80;
+  background:rgba(250,249,253,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.5rem;
+  font-weight:800;font-size:clamp(1.05rem,2.4vw,1.3rem);
+  color:var(--ink);letter-spacing:.02em;white-space:nowrap;
+}
+.logo-mark{
+  width:2rem;height:2rem;flex:0 0 auto;border-radius:10px;
+  background:linear-gradient(140deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:1.05rem;
+}
+.logo span.dot{color:var(--accent);}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--surface);
+  border-radius:12px;padding:.5rem .75rem;font-size:.95rem;cursor:pointer;color:var(--ink);
+}
+.primary-nav ul{
+  list-style:none;display:flex;gap:.25rem;margin:0;padding:0;flex-wrap:wrap;
+}
+.primary-nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;color:var(--ink-soft);
+  font-weight:600;font-size:.94rem;transition:background .25s,color .25s;
+}
+.primary-nav a:hover{background:var(--surface-alt);color:var(--brand-deep);}
+.primary-nav a[aria-current="page"]{background:var(--brand);color:#fff;}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 380px at 12% -10%,rgba(123,63,242,.22),transparent 60%),
+    radial-gradient(700px 340px at 92% 8%,rgba(242,163,63,.20),transparent 62%),
+    linear-gradient(180deg,#f7f4ff 0%,var(--bg) 100%);
+  padding:clamp(2.4rem,6vw,4.5rem) 0 clamp(2rem,5vw,3.4rem);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:rgba(123,63,242,.10);color:var(--brand-deep);
+  border:1px solid rgba(123,63,242,.22);
+  padding:.32rem .8rem;border-radius:999px;font-size:.82rem;font-weight:700;
+  margin-bottom:1rem;
+}
+.eyebrow i{width:.5rem;height:.5rem;border-radius:50%;background:var(--accent);display:inline-block;}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-soft);max-width:52ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin:1.3rem 0 1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.75rem 1.4rem;border-radius:12px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-deep));color:#fff;box-shadow:0 8px 20px rgba(79,31,184,.28);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(79,31,184,.36);color:#fff;}
+.btn-ghost{background:var(--surface);color:var(--brand-deep);border-color:var(--line);}
+.btn-ghost:hover{transform:translateY(-2px);border-color:var(--brand);color:var(--brand-deep);}
+.stat-row{display:flex;gap:1.6rem;flex-wrap:wrap;list-style:none;padding:0;margin:0;}
+.stat-row li{display:flex;flex-direction:column;}
+.stat-row b{font-size:clamp(1.3rem,2.6vw,1.7rem);color:var(--brand-deep);line-height:1.2;}
+.stat-row span{font-size:.84rem;color:var(--muted);}
+.hero-card{
+  background:var(--surface);border:1px solid var(--line);border-radius:calc(var(--radius) + 6px);
+  padding:1.2rem;box-shadow:var(--shadow);
+}
+.hero-card img{border-radius:var(--radius);aspect-ratio:16/10;object-fit:cover;margin-bottom:1rem;}
+.hero-card h2{font-size:1.05rem;margin-bottom:.3rem;}
+.hero-card p{font-size:.9rem;color:var(--muted);margin:0;}
+
+/* Sections */
+section{padding:clamp(2.4rem,5.5vw,4rem) 0;}
+.section-head{max-width:70ch;margin-bottom:1.8rem;}
+.section-head p{color:var(--muted);}
+.alt-bg{background:linear-gradient(180deg,#ffffff 0%,var(--surface-alt) 100%);border-block:1px solid var(--line);}
+
+/* Card grid */
+.grid{display:grid;gap:1.2rem;grid-template-columns:repeat(3,1fr);}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .28s cubic-bezier(.2,.7,.3,1),box-shadow .28s,border-color .28s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:rgba(123,63,242,.4);}
+.card-media{position:relative;}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.tag{
+  position:absolute;left:.7rem;top:.7rem;
+  background:rgba(21,19,31,.78);color:#fff;font-size:.75rem;font-weight:700;
+  padding:.22rem .62rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{margin-bottom:.4rem;}
+.card-body p{font-size:.92rem;color:var(--ink-soft);margin-bottom:.9rem;}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;}
+.chip{font-size:.78rem;color:var(--brand-deep);background:var(--surface-alt);padding:.2rem .6rem;border-radius:8px;font-weight:600;}
+.icon-btns{display:flex;gap:.4rem;}
+.icon-btn{
+  border:1px solid var(--line);background:var(--surface);border-radius:10px;
+  padding:.32rem .6rem;font-size:.8rem;cursor:pointer;color:var(--muted);
+  display:inline-flex;align-items:center;gap:.3rem;transition:.2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+.icon-btn.liked{background:#fdeef0;border-color:#f3b7c2;color:#c02a4a;}
+.icon-btn.saved{background:#fef6e6;border-color:#f0d09a;color:#a56a12;}
+
+/* Filter bar */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;
+  background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:.8rem;
+  box-shadow:var(--shadow);
+}
+.search-field{display:flex;flex:1 1 240px;gap:.5rem;}
+.search-field input{
+  flex:1;min-width:0;padding:.6rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font:inherit;font-size:.92rem;background:var(--bg);color:var(--ink);
+}
+.filter-btn{
+  border:1px solid var(--line);background:var(--surface);color:var(--ink-soft);
+  padding:.5rem .95rem;border-radius:10px;font-size:.88rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+.filter-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.result-note{font-size:.86rem;color:var(--muted);margin:0 0 1rem;}
+.empty-hint{display:none;padding:1.6rem;text-align:center;color:var(--muted);background:var(--surface);border:1px dashed var(--line);border-radius:14px;}
+
+/* Feature / list */
+.feature{
+  display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,3.5vw,2.6rem);align-items:center;
+}
+.feature img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;}
+.feature-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.7rem;}
+.feature-list li{
+  display:flex;gap:.7rem;background:var(--surface);border:1px solid var(--line);
+  border-radius:12px;padding:.8rem .95rem;font-size:.93rem;color:var(--ink-soft);
+  transition:border-color .25s,transform .25s;
+}
+.feature-list li:hover{border-color:rgba(123,63,242,.45);transform:translateX(4px);}
+.feature-list b{color:var(--brand-deep);}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;list-style:none;padding:0;margin:0;counter-reset:s;}
+.steps li{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.1rem;position:relative;
+}
+.steps li::before{
+  counter-increment:s;content:"0" counter(s);
+  font-size:1.5rem;font-weight:800;color:rgba(123,63,242,.28);
+  display:block;margin-bottom:.3rem;
+}
+.steps h3{font-size:1rem;margin-bottom:.35rem;}
+.steps p{font-size:.88rem;color:var(--muted);margin:0;}
+
+/* FAQ */
+.faq{max-width:820px;margin-inline:auto;display:grid;gap:.7rem;}
+.faq details{
+  background:var(--surface);border:1px solid var(--line);border-radius:14px;
+  padding:.95rem 1.1rem;transition:border-color .25s,box-shadow .25s;
+}
+.faq details[open]{border-color:rgba(123,63,242,.45);box-shadow:var(--shadow);}
+.faq summary{
+  cursor:pointer;font-weight:700;font-size:.98rem;list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;color:var(--ink);
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{
+  content:"+";font-size:1.2rem;color:var(--brand);font-weight:700;flex:0 0 auto;transition:transform .25s;
+}
+.faq details[open] summary::after{content:"−";}
+.faq p{font-size:.92rem;color:var(--ink-soft);margin:.7rem 0 0;}
+
+/* Newsletter */
+.cta-panel{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand) 62%,#9a5cf5);
+  color:#fff;border-radius:calc(var(--radius) + 8px);padding:clamp(1.6rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;
+  box-shadow:var(--shadow-hover);
+}
+.cta-panel h2{color:#fff;}
+.cta-panel p{color:rgba(255,255,255,.88);margin:0;}
+.cta-form{display:flex;flex-wrap:wrap;gap:.6rem;}
+.cta-form input{
+  flex:1 1 200px;padding:.75rem .95rem;border-radius:12px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.14);color:#fff;font:inherit;font-size:.92rem;
+}
+.cta-form input::placeholder{color:rgba(255,255,255,.72);}
+.cta-form .btn{background:#fff;color:var(--brand-deep);}
+.cta-form .btn:hover{background:#fff3df;color:var(--brand-deep);}
+.form-msg{font-size:.85rem;color:#ffe4bd;min-height:1.2em;margin:.4rem 0 0;}
+
+/* Footer */
+.site-footer{background:var(--ink);color:#cfc9e0;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:0;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem;}
+.site-footer p{font-size:.88rem;color:#a9a2c0;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;}
+.site-footer a{color:#cfc9e0;font-size:.88rem;}
+.site-footer a:hover{color:var(--accent);}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#9790ad;
+}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:12px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(21,19,31,.55);backdrop-filter:blur(3px);
+  display:grid;place-items:center;padding:1.2rem;z-index:300;opacity:0;pointer-events:none;transition:opacity .25s;
+}
+.modal-backdrop.show{opacity:1;pointer-events:auto;}
+.modal{
+  background:var(--surface);border-radius:var(--radius);max-width:520px;width:100%;
+  padding:1.5rem;box-shadow:0 24px 60px rgba(0,0,0,.35);max-height:88vh;overflow:auto;
+  transform:translateY(12px);transition:transform .25s;
+}
+.modal-backdrop.show .modal{transform:translateY(0);}
+.modal h3{margin-bottom:.5rem;}
+.modal p{font-size:.92rem;color:var(--ink-soft);}
+.modal-close{
+  margin-top:1rem;display:inline-flex;padding:.6rem 1.2rem;border-radius:10px;
+  border:1px solid var(--line);background:var(--surface-alt);cursor:pointer;font:inherit;font-weight:700;color:var(--brand-deep);
+}
+.totop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(79,31,184,.4);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;
+}
+.totop.show{opacity:1;pointer-events:auto;}
+.totop:hover{transform:translateY(-3px);}
+
+/* Responsive */
+@media (max-width:1024px){
+  .grid{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .hero-grid{grid-template-columns:1fr;}
+  .feature{grid-template-columns:1fr;}
+  .cta-panel{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.35rem;}
+  .primary-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:var(--surface);border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);
+    overflow:hidden;max-height:0;transition:max-height .3s ease;
+  }
+  .primary-nav.open{max-height:26rem;overflow:auto;}
+  .primary-nav ul{flex-direction:column;padding:.5rem 4%;gap:.15rem;}
+  .primary-nav a{padding:.7rem .8rem;}
+  .grid{grid-template-columns:1fr;}
+  .steps{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .stat-row{gap:1rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="魔兽rpg酒馆不打烊 首页">
+      <span class="logo-mark" aria-hidden="true">酒</span>
+      <span>魔兽rpg酒馆不打烊<span class="dot">·</span></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">☰ 菜单</button>
+    <nav class="primary-nav" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" aria-current="page">首页</a></li>
+        <li><a href="#maps">地图精选</a></li>
+        <li><a href="#guide">开黑指南</a></li>
+        <li><a href="#steps">入门步骤</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入酒馆</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><i></i>深夜不打烊 · 魔兽RPG玩家酒馆</span>
+        <h1>魔兽rpg酒馆不打烊：深夜开局，图图有伴</h1>
+        <p class="lead">
+          从经典防守到创意生存，从单人练手到六人默契，魔兽rpg酒馆不打烊把夜色中的每一次开黑都变成一场有热度的局。
+          这里收录热心玩家亲手打过的地图、口口相传的攻略与即时更新的酒馆资讯，让你在凌晨也能找到合拍的队友。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#maps">查看本季地图榜单</a>
+          <a class="btn btn-ghost" href="#guide">读深夜开黑指南</a>
+        </div>
+        <ul class="stat-row">
+          <li><b>380+</b><span>已评测地图</span></li>
+          <li><b>24h</b><span>酒馆常亮</span></li>
+          <li><b>6 人</b><span>标准车队</span></li>
+        </ul>
+      </div>
+      <aside class="hero-card" aria-label="本周推荐">
+        <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=900&q=70" alt="夜色中的电脑屏幕前，玩家正在体验魔兽RPG防守地图" loading="lazy">
+        <h2>本周热榜：长夜守望</h2>
+        <p>一张强调分工与资源管理的防守地图，中期双线压力考验团队沟通，适合喜欢慢节奏推进的深夜局。</p>
+      </aside>
+    </div>
+  </section>
+
+  <section id="maps">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>精选魔兽RPG地图档案</h2>
+        <p>每张地图都由酒馆常驻玩家试玩后记录，包含节奏、难度与适合的开黑人数。用下方搜索或标签筛选，快速找到今晚想开的那一局。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <div class="search-field">
+          <label class="skip" for="mapSearch">搜索地图</label>
+          <input id="mapSearch" type="search" placeholder="搜索地图名、类型或关键词，如 防守、塔防" autocomplete="off">
+        </div>
+        <button class="filter-btn" data-filter="all" aria-pressed="true" type="button">全部</button>
+        <button class="filter-btn" data-filter="防守" aria-pressed="false" type="button">防守</button>
+        <button class="filter-btn" data-filter="生存" aria-pressed="false" type="button">生存</button>
+        <button class="filter-btn" data-filter="塔防" aria-pressed="false" type="button">塔防</button>
+        <button class="filter-btn" data-filter="对抗" aria-pressed="false" type="button">对抗</button>
+      </div>
+      <p class="result-note" id="resultNote" aria-live="polite">共显示 6 张地图</p>
+
+      <div class="grid" id="mapGrid">
+        <article class="card" data-cat="防守" data-keywords="长夜守望 防守 分工 资源 深夜">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=700&q=70" alt="长夜守望防守地图中的夜间城镇防线截图" loading="lazy">
+            <span class="tag">防守</span>
+          </div>
+          <div class="card-body">
+            <h3>长夜守望</h3>
+            <p>以城防与资源循环为核心，前 15 分钟节奏舒缓，中期双线告急需要稳定指挥，适合人数齐全的队伍。</p>
+            <div class="card-meta">
+              <span class="chip">4–6 人</span>
+              <div class="icon-btns">
+                <button class="icon-btn like-btn" type="button" aria-label="为长夜守望点赞">👍 <span class="num">128</span></button>
+                <button class="icon-btn save-btn" type="button" aria-pressed="false" aria-label="收藏长夜守望">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="生存" data-keywords="余烬求生 生存 资源 探索 深夜">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=700&q=70" alt="余烬求生生存地图中的篝火营地与探索路线画面" loading="lazy">
+            <span class="tag">生存</span>
+          </div>
+          <div class="card-body">
+            <h3>余烬求生</h3>
+            <p>资源稀缺型生存图，背包管理与路线选择决定生死。单人也能玩，但两人分工探索会明显更稳。</p>
+            <div class="card-meta">
+              <span class="chip">2–4 人</span>
+              <div class="icon-btns">
+                <button class="icon-btn like-btn" type="button" aria-label="为余烬求生点赞">👍 <span class="num">96</span></button>
+                <button class="icon-btn save-btn" type="button" aria-pressed="false" aria-label="收藏余烬求生">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="塔防" data-keywords="符文塔阵 塔防 布局 优化 休闲">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=700&q=70" alt="符文塔阵塔防地图中密集排列的防御塔与路径布局" loading="lazy">
+            <span class="tag">塔防</span>
+          </div>
+          <div class="card-body">
+            <h3>符文塔阵</h3>
+            <p>强调塔位与增幅叠加，前期试错成本低，适合边聊边玩的轻松局，也适合研究极限通关的玩家。</p>
+            <div class="card-meta">
+              <span class="chip">1–3 人</span>
+              <div class="icon-btns">
+                <button class="icon-btn like-btn" type="button" aria-label="为符文塔阵点赞">👍 <span class="num">74</span></button>
+                <button class="icon-btn save-btn" type="button" aria-pressed="false" aria-label="收藏符文塔阵">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="对抗" data-keywords="赤砂竞技场 对抗 5v5 平衡 竞技">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=700&q=70" alt="赤砂竞技场对抗地图中的双方对峙与技能特效" loading="lazy">
+            <span class="tag">对抗</span>
+          </div>
+          <div class="card-body">
+            <h3>赤砂竞技场</h3>
+            <p>小规模团队对抗，装备路线清晰，节奏紧凑。适合已经熟悉老朋友阵容、想认真打一场的队伍。</p>
+            <div class="card-meta">
+              <span class="chip">5v5</span>
+              <div class="icon-btns">
+                <button class="icon-btn like-btn" type="button" aria-label="为赤砂竞技场点赞">👍 <span class="num">162</span></button>
+                <button class="icon-btn save-btn" type="button" aria-pressed="false" aria-label="收藏赤砂竞技场">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="防守" data-keywords="霜铁堡垒 防守 英雄成长 副本 合作">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1538481199705-c710c4e965fc?auto=format&fit=crop&w=700&q=70" alt="霜铁堡垒防守地图中的英雄角色与冰霜城墙" loading="lazy">
+            <span class="tag">防守</span>
+          </div>
+          <div class="card-body">
+            <h3>霜铁堡垒</h3>
+            <p>英雄成长线细腻，装备合成树清晰，适合喜欢一步步养成角色的玩家。前期建议安排一人专职经济。</p>
+            <div class="card-meta">
+              <span class="chip">3–5 人</span>
+              <div class="icon-btns">
+                <button class="icon-btn like-btn" type="button" aria-label="为霜铁堡垒点赞">👍 <span class="num">111</span></button>
+                <button class="icon-btn save-btn" type="button" aria-pressed="false" aria-label="收藏霜铁堡垒">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="生存" data-keywords="潮汐孤岛 生存 团队 资源 探索">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?auto=format&fit=crop&w=700&q=70" alt="潮汐孤岛生存地图中的海岛地形与登岛队伍" loading="lazy">
+            <span class="tag">生存</span>
+          </div>
+          <div class="card-body">
+            <h3>潮汐孤岛</h3>
+            <p>海岛主题生存图，白天建设、夜晚防守，节奏分明。团队的资源分配决定后半程能否撑过涨潮。</p>
+            <div class="card-meta">
+              <span class="chip">2–6 人</span>
+              <div class="icon-btns">
+                <button class="icon-btn like-btn" type="button" aria-label="为潮汐孤岛点赞">👍 <span class="num">88</span></button>
+                <button class="icon-btn save-btn" type="button" aria-pressed="false" aria-label="收藏潮汐孤岛">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint">没有找到匹配的地图，试试“防守”“生存”或换个关键词。</p>
+    </div>
+  </section>
+
+  <section id="guide" class="alt-bg">
+    <div class="wrap">
+      <div class="feature">
+        <img src="https://images.unsplash.com/photo-1553481187-be93c21490a9?auto=format&fit=crop&w=900&q=70" alt="几名玩家在夜间通过耳机交流战术，屏幕上是魔兽RPG地图" loading="lazy">
+        <div>
+          <h2>深夜开黑指南：把好局留在酒馆</h2>
+          <p>夜里的队伍往往更安静也更有耐心。魔兽rpg酒馆不打烊整理了常驻玩家的经验，让每次深夜开局都更顺畅，减少等待与情绪消耗。</p>
+          <ul class="feature-list">
+            <li><span>🎧</span><span><b>先定节奏：</b>开局前说清楚是“轻松一图”还是“认真冲关”，避免中途对节奏产生分歧。</span></li>
+            <li><span>🧭</span><span><b>分工早一点：</b>经济、输出、控场各自认领，比事后再弥补省下很多时间。</span></li>
+            <li><span>💬</span><span><b>语音短句化：</b>报点用一句话说清位置与危险，比长句子更高效。</span></li>
+            <li><span>🌙</span><span><b>控制时长：</b>深夜局建议提前约定结束时间，留出余量，第二天状态更好。</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="steps">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>第一次来到酒馆？四步就能开局</h2>
+        <p>不需要复杂准备，按顺序做，通常十分钟内就能进图。酒馆也会在每一步给出提示。</p>
+      </div>
+      <ol class="steps">
+        <li>
+          <h3>挑选地图</h3>
+          <p>按人数和设备情况选择合适地图，新手优先选标注了“节奏舒缓”的防守图。</p>
+        </li>
+        <li>
+          <h3>预约时段</h3>
+          <p>在酒馆的时段榜里寻找同一时间开局的玩家，约定队伍规模与目标。</p>
+        </li>
+        <li>
+          <h3>进房准备</h3>
+          <p>进房后先确认版本一致、英雄与路线分工清楚，再开始倒计时。</p>
+        </li>
+        <li>
+          <h3>复盘留档</h3>
+          <p>结束后把难点记录在酒馆档案里，下一局直接沿用成熟路线。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="faq" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>酒馆常见问题</h2>
+        <p>关于地图选择、团队配合与时段活动的常见疑问，点开即可查看解答。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>魔兽rpg酒馆不打烊适合完全的新手吗？</summary>
+          <p>适合。酒馆会把地图按难度与节奏标注清楚，新手可以从单人塔防图开始熟悉操作，再逐步过渡到多人防守图，逐步掌握经济与分工。</p>
+        </details>
+        <details>
+          <summary>深夜时段真的有人一起开黑吗？</summary>
+          <p>夜里是酒馆最热闹的时段之一。时段榜会显示当前在线人数与正在开局的地图，你可以直接加入正在等待的队伍。</p>
+        </details>
+        <details>
+          <summary>地图评测的依据是什么？</summary>
+          <p>评测由常驻玩家在多次试玩后整理，主要记录难度曲线、节奏、团队依赖度与常见失误点，帮助玩家快速判断是否适合自己。</p>
+        </details>
+        <details>
+          <summary>收藏和点赞有什么用？</summary>
+          <p>收藏会保存你感兴趣的地图，方便下次直接找回；点赞数据会参与酒馆的季度榜单统计，让更多玩家看到值得一玩的地图。</p>
+        </details>
+        <details>
+          <summary>如何向酒馆推荐新地图？</summary>
+          <p>在“加入酒馆”区域留下联系邮箱，并写明地图名称与体验说明，酒馆会安排试玩并决定是否收入地图档案。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="cta-panel">
+        <div>
+          <h2>加入酒馆常驻夜场</h2>
+          <p>留下邮箱，获取每周地图榜单、深夜开黑时段与酒馆活动通知。我们只发送与魔兽RPG相关的内容，随时可以退出。</p>
+        </div>
+        <form class="cta-form" id="joinForm" novalidate>
+          <label class="skip" for="emailInput">邮箱地址</label>
+          <input id="emailInput" type="email" placeholder="你的邮箱地址" required>
+          <button class="btn btn-primary" type="submit">订阅夜场通知</button>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h3>魔兽rpg酒馆不打烊</h3>
+      <p>一个为魔兽RPG玩家准备的深夜酒馆，记录地图、分享攻略、约好每一场开黑。夜色再深，酒馆的灯一直亮着。</p>
+    </div>
+    <div>
+      <h3>快速导航</h3>
+      <ul>
+        <li><a href="#maps">地图精选</a></li>
+        <li><a href="#guide">开黑指南</a></li>
+        <li><a href="#steps">入门步骤</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>热门标签</h3>
+      <ul>
+        <li><a href="#maps">防守地图推荐</a></li>
+        <li><a href="#maps">生存地图攻略</a></li>
+        <li><a href="#maps">塔防布局技巧</a></li>
+        <li><a href="#guide">深夜开黑礼仪</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>酒馆时段</h3>
+      <ul>
+        <li><a href="#join">晚间 20:00 常规局</a></li>
+        <li><a href="#join">深夜 23:00 车队局</a></li>
+        <li><a href="#join">凌晨 02:00 休闲局</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 魔兽rpg酒馆不打烊 · 内容为玩家社区整理</span>
+    <span>页面由独立开发者维护 · 关键词：魔兽RPG 深夜开黑 地图评测</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">分享提示</h3>
+    <p id="modalText">链接已准备好，你可以复制后发送给酒馆里的队友，直接进入对应板块。</p>
+    <button class="modal-close" id="modalClose" type="button">知道了</button>
+  </div>
+</div>
+
+<button class="totop" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* 地图筛选与搜索 */
+  var grid = document.getElementById('mapGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var searchInput = document.getElementById('mapSearch');
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var resultNote = document.getElementById('resultNote');
+  var emptyHint = document.getElementById('emptyHint');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var term = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var kw = (card.getAttribute('data-keywords') + ' ' + card.textContent).toLowerCase();
+      var catOk = (activeFilter === 'all') || (cat === activeFilter);
+      var termOk = !term || kw.indexOf(term) !== -1;
+      var show = catOk && termOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    resultNote.textContent = '共显示 ' + visible + ' 张地图';
+    emptyHint.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      activeFilter = btn.getAttribute('data-filter');
+      filterBtns.forEach(function(b){ b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞与收藏 */
+  grid.addEventListener('click', function(e){
+    var like = e.target.closest('.like-btn');
+    if(like){
+      var num = like.querySelector('.num');
+      var n = parseInt(num.textContent, 10);
+      if(like.classList.contains('liked')){
+        like.classList.remove('liked');
+        num.textContent = n - 1;
+      }else{
+        like.classList.add('liked');
+        num.textContent = n + 1;
+        showToast('已点赞，这份好评会进入酒馆榜单');
+      }
+      return;
+    }
+    var save = e.target.closest('.save-btn');
+    if(save){
+      var pressed = save.getAttribute('aria-pressed') === 'true';
+      save.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      save.classList.toggle('saved', !pressed);
+      save.innerHTML = pressed ? '☆ 收藏' : '★ 已收藏';
+      showToast(pressed ? '已取消收藏' : '已收藏，下次可从档案中找回');
+    }
+  });
+
+  /* 订阅表单 */
+  var form = document.getElementById('joinForm');
+  var emailInput = document.getElementById('emailInput');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = emailInput.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    if(!ok){
+      formMsg.textContent = '请输入有效的邮箱地址，例如 player@example.com';
+      emailInput.focus();
+      return;
+    }
+    formMsg.textContent = '订阅成功，下一期夜场通知会送到 ' + val;
+    emailInput.value = '';
+    showToast('欢迎加入酒馆常驻夜场');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* 分享提示弹窗 */
+  var modal = document.getElementById('modal');
+  var modalClose = document.getElementById('modalClose');
+  var shareTrigger = document.getElementById('maps');
+  if(shareTrigger){
+    shareTrigger.addEventListener('dblclick', function(){
+      modal.classList.add('show');
+    });
+  }
+  modalClose.addEventListener('click', function(){ modal.classList.remove('show'); });
+  modal.addEventListener('click', function(e){ if(e.target === modal) modal.classList.remove('show'); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modal.classList.remove('show');
+  });
+})();
+</script>
+</body>
+</html>
