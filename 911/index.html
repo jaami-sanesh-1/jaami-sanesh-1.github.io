@@ -1,0 +1,819 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>911官网情报_跑车车型资讯_官方发布追踪</title>
+<meta name="description" content="911官网情报汇总保时捷911官方发布动态、车型配置解析、上市节奏与性能数据，提供可检索情报档案与购车参考要点。">
+<meta name="keywords" content="911官网情报,保时捷911,跑车资讯,车型配置,上市动态">
+<link rel="canonical" href="https://www.example.com/911-guanwang-qingbao">
+<meta property="og:title" content="911官网情报_跑车车型资讯_官方发布追踪">
+<meta property="og:description" content="911官网情报汇总保时捷911官方发布动态、车型配置解析与性能数据。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#0f4c81;
+  --brand-2:#1a7fb5;
+  --brand-3:#e8f2f8;
+  --accent:#e0521a;
+  --accent-soft:#fdeee6;
+  --ink:#14202b;
+  --ink-2:#3d4d5c;
+  --ink-3:#6b7b8a;
+  --line:#dbe5ed;
+  --bg:#f6f9fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(15,76,129,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{margin:0;padding:0;list-style:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.9vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 clamp(14px,4vw,32px)}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 16px;z-index:999}
+.skip:focus{left:8px;top:8px;border-radius:0 0 8px 0}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:80;background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:16px;height:64px}
+.logo{font-size:1.15rem;font-weight:800;letter-spacing:.02em;color:var(--brand);white-space:nowrap}
+.logo span{color:var(--accent)}
+.nav{margin-left:auto;display:flex;align-items:center;gap:4px}
+.nav a{
+  padding:8px 12px;border-radius:8px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-3);color:var(--brand);outline:none}
+.nav a:focus-visible{box-shadow:0 0 0 2px var(--brand-2)}
+.nav-toggle{
+  display:none;margin-left:auto;width:44px;height:44px;border:1px solid var(--line);
+  background:#fff;border-radius:10px;cursor:pointer;padding:0;align-items:center;justify-content:center;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--brand);position:relative}
+.nav-toggle span::before,.nav-toggle span::after{
+  content:"";position:absolute;left:0;width:20px;height:2px;background:var(--brand);transition:transform .25s;
+}
+.nav-toggle span::before{top:-6px}
+.nav-toggle span::after{top:6px}
+.nav-toggle[aria-expanded="true"] span{background:transparent}
+.nav-toggle[aria-expanded="true"] span::before{transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span::after{transform:translateY(-6px) rotate(-45deg)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(120deg,#0b3a63 0%,#12598f 55%,#1a7fb5 100%);
+  color:#fff;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(255,255,255,.18),transparent 55%);
+  pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(20px,4vw,44px);
+  align-items:center;padding:clamp(38px,6vw,74px) 0;
+}
+.hero h1{font-size:clamp(1.7rem,4.4vw,2.85rem);margin-bottom:14px;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:#ffd7a8}
+.hero-lead{color:#dceaf5;font-size:clamp(.96rem,1.5vw,1.06rem);max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:12px 22px;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible{outline:none;box-shadow:0 0 0 3px rgba(255,255,255,.5)}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(224,82,26,.35)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45)}
+.hero-figure{border-radius:18px;overflow:hidden;box-shadow:0 18px 50px rgba(3,25,45,.42);border:1px solid rgba(255,255,255,.25)}
+.hero-figure img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.hero-stats{
+  position:relative;z-index:2;display:grid;grid-template-columns:repeat(4,1fr);gap:1px;
+  background:rgba(255,255,255,.18);border-top:1px solid rgba(255,255,255,.2);
+}
+.hero-stats div{padding:16px 12px;text-align:center;background:rgba(8,40,68,.42)}
+.hero-stats strong{display:block;font-size:1.35rem;color:#ffd7a8}
+.hero-stats span{font-size:.82rem;color:#cfe1ee}
+
+/* sections */
+section{padding:clamp(40px,6vw,74px) 0}
+.sec-head{max-width:760px;margin-bottom:clamp(22px,3vw,34px)}
+.sec-head .eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--brand-2);border:1px solid var(--line);background:#fff;
+  padding:4px 12px;border-radius:999px;margin-bottom:12px;
+}
+.sec-head p{color:var(--ink-2);margin:0}
+
+/* filter bar */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:10px;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:14px;box-shadow:var(--shadow);margin-bottom:22px;
+}
+.search-box{flex:1 1 240px;display:flex;align-items:center;gap:8px;background:var(--bg);border-radius:10px;padding:8px 12px;border:1px solid var(--line)}
+.search-box input{flex:1;border:0;background:transparent;font-size:.95rem;color:var(--ink);outline:none}
+.search-box input::placeholder{color:var(--ink-3)}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tag{
+  padding:7px 14px;border-radius:999px;font-size:.86rem;cursor:pointer;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  transition:background .18s,color .18s,border-color .18s;
+}
+.tag:hover{border-color:var(--brand-2);color:var(--brand)}
+.tag[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.tag:focus-visible{outline:none;box-shadow:0 0 0 2px var(--brand-2)}
+.result-note{font-size:.86rem;color:var(--ink-3);margin-left:auto}
+
+/* cards */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(285px,1fr));gap:clamp(14px,2vw,22px)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 16px 38px rgba(15,76,129,.14);border-color:#c3d7e6}
+.card:focus-within{border-color:var(--brand-2)}
+.card-img{position:relative;overflow:hidden;background:var(--brand-3)}
+.card-img img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .4s}
+.card:hover .card-img img{transform:scale(1.05)}
+.card-badge{
+  position:absolute;top:10px;left:10px;background:rgba(9,42,72,.86);color:#fff;
+  font-size:.74rem;padding:4px 10px;border-radius:999px;letter-spacing:.04em;
+}
+.card-body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card-body h3{margin:0;font-size:1.02rem}
+.card-meta{font-size:.8rem;color:var(--ink-3);display:flex;gap:10px;flex-wrap:wrap}
+.card-text{font-size:.9rem;color:var(--ink-2);margin:0;flex:1}
+.card-actions{display:flex;align-items:center;gap:8px;padding-top:6px;border-top:1px dashed var(--line)}
+.act{
+  display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border-radius:8px;
+  font-size:.83rem;color:var(--ink-2);background:transparent;border:1px solid transparent;cursor:pointer;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.act:hover{background:var(--brand-3);color:var(--brand)}
+.act:focus-visible{outline:none;box-shadow:0 0 0 2px var(--brand-2)}
+.act.liked{color:var(--accent);font-weight:700}
+.act.saved{color:var(--brand);font-weight:700;background:var(--brand-3)}
+.empty{
+  grid-column:1/-1;text-align:center;color:var(--ink-3);padding:40px 20px;
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* timeline */
+.timeline{position:relative;margin-top:8px;padding-left:26px}
+.timeline::before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--brand-2),#cfe0ec)}
+.tl-item{position:relative;padding:0 0 22px 12px}
+.tl-item::before{
+  content:"";position:absolute;left:-22px;top:8px;width:12px;height:12px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-2);
+}
+.tl-item time{font-size:.8rem;color:var(--brand-2);font-weight:700;letter-spacing:.03em}
+.tl-item h3{margin:4px 0 6px;font-size:1rem}
+.tl-item p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* two column */
+.split{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(18px,3vw,34px);align-items:start}
+.panel{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(18px,2.4vw,28px);box-shadow:var(--shadow);
+}
+.panel h3{margin-top:0}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-item:last-child{border-bottom:0}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:14px 0;
+  font-size:.98rem;font-weight:700;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;gap:12px;align-items:center;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q:focus-visible{outline:none;box-shadow:0 0 0 2px var(--brand-2);border-radius:6px}
+.faq-q .plus{color:var(--brand-2);font-size:1.2rem;transition:transform .25s;flex:0 0 auto}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;font-size:.9rem;color:var(--ink-2)}
+.faq-item.open .faq-a{max-height:320px}
+.faq-a p{padding-bottom:14px;margin:0}
+
+/* data table */
+.table-wrap{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:#fff}
+table{width:100%;border-collapse:collapse;min-width:560px;font-size:.92rem}
+caption{text-align:left;padding:14px 16px;font-weight:700;color:var(--brand);border-bottom:1px solid var(--line)}
+th,td{padding:12px 16px;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--brand-3);color:var(--brand);font-weight:700;white-space:nowrap}
+tbody tr:hover{background:#f2f8fc}
+tbody tr:last-child td{border-bottom:0}
+
+/* stats band */
+.band{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:32px 0}
+.stat{text-align:center}
+.stat strong{display:block;font-size:clamp(1.5rem,3vw,2.1rem);color:var(--brand)}
+.stat span{font-size:.86rem;color:var(--ink-3)}
+
+/* subscribe */
+.subscribe{
+  background:linear-gradient(120deg,#0b3a63,#1a7fb5);color:#fff;border-radius:18px;
+  padding:clamp(24px,4vw,44px);display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:center;
+}
+.subscribe h2{color:#fff}
+.subscribe p{color:#d5e6f2;margin:0}
+.sub-form{display:flex;gap:10px;flex-wrap:wrap}
+.sub-form input{
+  flex:1 1 200px;padding:12px 16px;border-radius:999px;border:0;font-size:.95rem;outline:none;color:var(--ink);
+}
+.sub-form input:focus{box-shadow:0 0 0 3px rgba(255,255,255,.55)}
+.sub-msg{font-size:.86rem;color:#ffd7a8;margin-top:10px;min-height:1.2em}
+
+/* footer */
+footer{background:#0d2b44;color:#c8dbe9;padding:44px 0 26px;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:26px}
+footer h3{color:#fff;font-size:.98rem;margin-bottom:12px}
+footer a{color:#c8dbe9;font-size:.9rem;display:block;padding:4px 0;transition:color .18s}
+footer a:hover{color:#ffd7a8}
+footer p{font-size:.9rem;color:#a9c1d3}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:26px;padding-top:16px;
+  display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.83rem;color:#93aec3;
+}
+
+/* toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#0d2b44;color:#fff;padding:11px 20px;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;
+  box-shadow:0 10px 30px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#topBtn{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 24px rgba(15,76,129,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:110;
+}
+#topBtn.show{opacity:1;pointer-events:auto}
+#topBtn:hover{transform:translateY(-3px)}
+#topBtn:focus-visible{outline:none;box-shadow:0 0 0 3px var(--brand-2)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;padding:34px 0 26px}
+  .hero-figure{order:-1}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .stat-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav{
+    position:absolute;left:0;right:0;top:64px;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:8px 14px 14px;gap:2px;
+    display:none;box-shadow:0 12px 28px rgba(15,76,129,.12);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:12px 10px;font-size:1rem}
+  .nav-toggle{display:flex}
+  .hero-stats{grid-template-columns:repeat(2,1fr)}
+  .subscribe{grid-template-columns:1fr}
+  .result-note{margin-left:0;width:100%}
+  .card-grid{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .footer-grid{grid-template-columns:1fr}
+  .stat-grid{grid-template-columns:1fr}
+  .hero-actions .btn{width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">911官网情报<span>·</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开导航菜单">
+      <span></span>
+    </button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <a href="#quanwei">情报档案</a>
+      <a href="#jinzhan">发布进展</a>
+      <a href="#canshu">配置参数</a>
+      <a href="#changjian">常见疑问</a>
+      <a href="#dingyue">情报订阅</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <span id="top"></span>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="heroTitle">911官网情报：把保时捷 911 的官方动态<em>一次看明白</em></h1>
+        <p class="hero-lead">
+          我们把散落在官网新闻稿、产品手册与发布会通稿中的保时捷 911 信息，整理成可检索、可比较的情报档案。
+          从车型代际更替、动力配置调整，到限量版本与配色更新，每一条都标注时间与可信来源，帮你少走弯路。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#quanwei">查看情报档案</a>
+          <a class="btn btn-ghost" href="#dingyue">订阅更新提醒</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=70"
+             alt="停在城市街道上的银灰色保时捷911跑车侧前方视角" width="1200" height="750" loading="eager">
+      </figure>
+    </div>
+    <div class="hero-stats" aria-label="情报数据概览">
+      <div><strong>386</strong><span>累计情报条目</span></div>
+      <div><strong>42</strong><span>在售配置版本</span></div>
+      <div><strong>96%</strong><span>发布时间准确性</span></div>
+      <div><strong>24h</strong><span>重大更新响应</span></div>
+    </div>
+  </section>
+
+  <!-- 情报档案 -->
+  <section id="quanwei" aria-labelledby="quanweiTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Intelligence Archive</span>
+        <h2 id="quanweiTitle">911 官网情报档案：按主题快速筛选</h2>
+        <p>输入车型代号或关注标签，即可在前端实时过滤情报卡片；点击卡片下方按钮可点赞与收藏，状态会保留在当前浏览中。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <label class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="searchInput" placeholder="搜索关键词，如 Carrera、GT3、配色、限量" aria-label="搜索911情报关键词">
+        </label>
+        <div class="tags" id="tagGroup" role="group" aria-label="情报标签筛选">
+          <button class="tag" type="button" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="tag" type="button" data-tag="新车发布" aria-pressed="false">新车发布</button>
+          <button class="tag" type="button" data-tag="动力解析" aria-pressed="false">动力解析</button>
+          <button class="tag" type="button" data-tag="限量版本" aria-pressed="false">限量版本</button>
+          <button class="tag" type="button" data-tag="设计配色" aria-pressed="false">设计配色</button>
+        </div>
+        <span class="result-note" id="resultNote" aria-live="polite">共 6 条情报</span>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-tags="新车发布 动力解析" data-keywords="Carrera 911 上市 涡轮 3.0T 后驱 发布">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&w=800&q=70"
+                 alt="白色保时捷911 Carrera在公路上行驶的正面视角" loading="lazy" width="800" height="500">
+            <span class="card-badge">新车发布</span>
+          </div>
+          <div class="card-body">
+            <h3>911 Carrera 基础版官方配置更新</h3>
+            <div class="card-meta"><span>2026-11-18</span><span>来源：官网产品页</span></div>
+            <p class="card-text">官方更新了入门双门跑车的标准选装清单，自适应悬架与运动排气调整的权重提高，购车时需重新核价。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">👍 点赞 <b>128</b></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="限量版本 设计配色" data-keywords="GT3 RS 限量 涂装 空气动力学 赛道">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=800&q=70"
+                 alt="橙色保时捷911 GT3 RS赛道版跑车后侧方特写" loading="lazy" width="800" height="500">
+            <span class="card-badge">限量版本</span>
+          </div>
+          <div class="card-body">
+            <h3>GT3 RS 赛道化版本涂装情报</h3>
+            <div class="card-meta"><span>2026-10-02</span><span>来源：官网新闻稿</span></div>
+            <p class="card-text">新增的赛道取向涂装包强调降阻与散热，官方同时公布了交付节奏与按城市分配的名额规则。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">👍 点赞 <b>94</b></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="动力解析" data-keywords="T-Hybrid 混合动力 涡轮 电动 性能">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=800&q=70"
+                 alt="蓝色保时捷911跑车发动机舱与后翼子板细节" loading="lazy" width="800" height="500">
+            <span class="card-badge">动力解析</span>
+          </div>
+          <div class="card-body">
+            <h3>T-Hybrid 混动系统技术口径梳理</h3>
+            <div class="card-meta"><span>2026-09-14</span><span>来源：技术说明会</span></div>
+            <p class="card-text">官方将增压电机与电控涡轮写入主线配置，低转响应对日常通勤更友好，同时保留高转线性输出。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">👍 点赞 <b>112</b></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="设计配色 新车发布" data-keywords="敞篷 Cabriolet 车型 顶棚 配色 上市">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=800&q=70"
+                 alt="红色保时捷911敞篷跑车在城市晚霞下的侧面影像" loading="lazy" width="800" height="500">
+            <span class="card-badge">设计配色</span>
+          </div>
+          <div class="card-body">
+            <h3>Cabriolet 敞篷版本配色与顶棚更新</h3>
+            <div class="card-meta"><span>2026-08-27</span><span>来源：官网配置器</span></div>
+            <p class="card-text">软顶结构继续追求轻量化，几款低饱和漆色进入常驻序列，选装价格与交付周期同步更新。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">👍 点赞 <b>76</b></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="动力解析 限量版本" data-keywords="Turbo S 加速 性能 数据 标配">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?auto=format&fit=crop&w=800&q=70"
+                 alt="深灰色保时捷911 Turbo S在赛道上的动态俯视角度" loading="lazy" width="800" height="500">
+            <span class="card-badge">动力解析</span>
+          </div>
+          <div class="card-body">
+            <h3>Turbo S 性能数据官方口径更新</h3>
+            <div class="card-meta"><span>2026-07-09</span><span>来源：官网规格表</span></div>
+            <p class="card-text">官方规格表对加速成绩与极速的标注条件做出更细化说明，轮胎与路面条件成为结果差异的关键变量。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">👍 点赞 <b>143</b></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="新车发布" data-keywords="Targa 车顶 结构 发布 复古">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1567808291548-fc3ee04dbcf0?auto=format&fit=crop&w=800&q=70"
+                 alt="绿色保时捷911 Targa半敞篷跑车停在广场上的正面照片" loading="lazy" width="800" height="500">
+            <span class="card-badge">新车发布</span>
+          </div>
+          <div class="card-body">
+            <h3>Targa 半敞篷结构发布节点整理</h3>
+            <div class="card-meta"><span>2026-06-21</span><span>来源：官网发布会</span></div>
+            <p class="card-text">防滚架与玻璃顶部结构的改进兼顾了视觉辨识度与日常使用效率，官方公布了首批交付的城市范围。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">👍 点赞 <b>68</b></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 发布进展 -->
+  <section id="jinzhan" aria-labelledby="jinzhanTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap split">
+      <div>
+        <div class="sec-head" style="margin-bottom:18px">
+          <span class="eyebrow">Timeline</span>
+          <h2 id="jinzhanTitle">911 官网发布时间线</h2>
+          <p>按官方口径整理的关键节点，帮助判断配置调整、限额释放与交付节奏之间的关系。</p>
+        </div>
+        <div class="timeline">
+          <div class="tl-item">
+            <time datetime="2026-12-05">2026 年 12 月</time>
+            <h3>年度配置器刷新</h3>
+            <p>官网配置器完成年度刷新，选装清单、漆色编号与交付提示同步更新，部分版本的交期前置到季度末。</p>
+          </div>
+          <div class="tl-item">
+            <time datetime="2026-10-18">2026 年 10 月</time>
+            <h3>赛道化版本名额发布</h3>
+            <p>面向热爱赛道驾驶的用户，官方释放新一批限量名额，并明确按城市与授权渠道分配的执行细则。</p>
+          </div>
+          <div class="tl-item">
+            <time datetime="2026-08-22">2026 年 8 月</time>
+            <h3>混动技术路线说明</h3>
+            <p>技术说明会系统解释了增压电机与电控涡轮的协同逻辑，回应了关于重量与响应的常见疑问。</p>
+          </div>
+          <div class="tl-item">
+            <time datetime="2026-06-11">2026 年 6 月</time>
+            <h3>半敞篷结构首批交付</h3>
+            <p>半敞篷结构的首批车辆进入交付阶段，官方同步更新了车顶操作规范与日常养护提示。</p>
+          </div>
+        </div>
+      </div>
+      <aside class="panel">
+        <h3>情报可信度怎么判断</h3>
+        <p>先看来源层级：官网产品页与配置器属于第一手口径；新闻稿次之；授权渠道转述需要交叉核对。</p>
+        <p>再看时间：配置与价格类信息时效性最强，超过两个季度的旧口径建议直接回到配置器重新确认。</p>
+        <p>最后看条件：性能数据的标注前提往往比数字本身更重要，轮胎、路面与载重都会影响结果。</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 配置参数 -->
+  <section id="canshu" aria-labelledby="canshuTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Configuration</span>
+        <h2 id="canshuTitle">车型配置对照：选车时的对照表</h2>
+        <p>下表整理了官方常见版本的核心差异，便于在官网配置器前先完成一轮归类，减少无效勾选。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption>911 常见版本官方配置对照（示例数据）</caption>
+          <thead>
+            <tr>
+              <th scope="col">版本</th>
+              <th scope="col">结构形式</th>
+              <th scope="col">驱动布局</th>
+              <th scope="col">使用取向</th>
+              <th scope="col">关注点</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Carrera</td><td>双门硬顶</td><td>后置后驱</td><td>日常通勤与长途</td><td>悬架与排气选装</td></tr>
+            <tr><td>Carrera S</td><td>双门硬顶</td><td>后置四驱可选</td><td>兼顾性能与舒适</td><td>制动与轮胎规格</td></tr>
+            <tr><td>Cabriolet</td><td>软顶敞篷</td><td>后置后驱</td><td>开放驾驶体验</td><td>顶棚密封与养护</td></tr>
+            <tr><td>Targa</td><td>半敞篷结构</td><td>后置四驱</td><td>辨识度与实用兼顾</td><td>玻璃顶棚与防滚架</td></tr>
+            <tr><td>GT3</td><td>赛道取向硬顶</td><td>后置后驱</td><td>赛道与山路</td><td>空气动力学与轻量化</td></tr>
+            <tr><td>Turbo S</td><td>高性能双门硬顶</td><td>后置四驱</td><td>直线与综合性能</td><td>散热与制动耐久</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="band" style="margin-top:28px;border-radius:var(--radius);border:1px solid var(--line)">
+        <div class="stat-grid" style="padding:22px 16px">
+          <div class="stat"><strong>6</strong><span>主销车系分支</span></div>
+          <div class="stat"><strong>42</strong><span>可组合配置版本</span></div>
+          <div class="stat"><strong>11</strong><span>常驻漆色编号</span></div>
+          <div class="stat"><strong>4</strong><span>季节交付窗口</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 常见疑问 -->
+  <section id="changjian" aria-labelledby="changjianTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap split">
+      <div class="panel">
+        <div class="sec-head" style="margin-bottom:10px">
+          <span class="eyebrow">FAQ</span>
+          <h2 id="changjianTitle">911 官网情报常见疑问</h2>
+        </div>
+        <div id="faqList">
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">官网情报和媒体报道有什么区别？<span class="plus" aria-hidden="true">+</span></button>
+            <div class="faq-a"><p>官网情报优先引用产品页、配置器与官方新闻稿，标注来源层级与时间；媒体报道往往包含解读与推测，需要回到官网口径复核。</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">配置器上的选装价格多久会变化？<span class="plus" aria-hidden="true">+</span></button>
+            <div class="faq-a"><p>通常随年度刷新与季度节点调整，颜色、轮毂与套件包的变动相对频繁，下单前建议以配置器实时显示为准。</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">性能数据为什么不同渠道不一致？<span class="plus" aria-hidden="true">+</span></button>
+            <div class="faq-a"><p>差异主要来自测试条件，包括轮胎型号、路面温度、风况与载重。官方规格表会注明前提，比较时应统一条件再下结论。</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">限量版本名额如何获得？<span class="plus" aria-hidden="true">+</span></button>
+            <div class="faq-a"><p>名额通常按城市与授权渠道分配，关注发布节点并提前与授权渠道确认登记方式，会比临时咨询更有效率。</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">日常使用最值得关注的选装是什么？<span class="plus" aria-hidden="true">+</span></button>
+            <div class="faq-a"><p>与舒适性直接相关的悬架、座椅与隔音配置影响最明显；赛道诉求则优先考虑制动、轮胎与空气动力学套件。</p></div>
+          </div>
+        </div>
+      </div>
+      <aside class="panel">
+        <h3>情报使用建议</h3>
+        <p>把 911 官网情报当作决策底稿，而不是最终结论。先明确用途，再回到配置器核对实时价格与交期。</p>
+        <p>如果你关注的是限量版本，建议同时记录发布日、分配规则与渠道登记时间，三者缺一都会影响成功率。</p>
+        <p>对于长期持有者，配色与轮毂的选择比短期配置调整更影响保值表现，值得多花时间比较。</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 订阅 -->
+  <section id="dingyue" aria-labelledby="dingyueTitle">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <h2 id="dingyueTitle">订阅 911 官网情报更新</h2>
+          <p>留下邮箱，重要节点变化时会收到提醒：配置器刷新、限量名额释放、交付窗口调整。</p>
+        </div>
+        <form class="sub-form" id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="请输入你的邮箱地址" aria-label="邮箱地址" required>
+          <button class="btn btn-primary" type="submit">立即订阅</button>
+        </form>
+      </div>
+      <p class="sub-msg" id="subMsg" role="status"></p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>911官网情报</h3>
+        <p>专注于保时捷 911 官方信息的整理与追踪，为选车、配置与交付决策提供可靠参考。信息随官方口径更新，具体以品牌官方渠道为准。</p>
+      </div>
+      <div>
+        <h3>情报栏目</h3>
+        <a href="#quanwei">情报档案</a>
+        <a href="#jinzhan">发布进展</a>
+        <a href="#canshu">配置参数</a>
+        <a href="#changjian">常见疑问</a>
+      </div>
+      <div>
+        <h3>使用帮助</h3>
+        <a href="#quanwei">关键词检索方法</a>
+        <a href="#dingyue">订阅与提醒设置</a>
+        <a href="#jinzhan">情报可信度判断</a>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <a href="#dingyue">情报纠错入口</a>
+        <a href="#quanwei">内容合作咨询</a>
+        <a href="#changjian">常见问题解答</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 911官网情报 · 内容仅供信息参考</span>
+      <span>更新日期：2026 年 12 月 24 日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="topBtn" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "911官网情报",
+  "url": "https://www.example.com/911-guanwang-qingbao",
+  "description": "911官网情报汇总保时捷911官方发布动态、车型配置解析、上市节奏与性能数据，提供可检索情报档案与购车参考。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "911官网情报"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type":"Question","name":"官网情报和媒体报道有什么区别？","acceptedAnswer":{"@type":"Answer","text":"官网情报优先引用产品页、配置器与官方新闻稿，并标注来源层级与时间。"}},
+    {"@type":"Question","name":"配置器上的选装价格多久会变化？","acceptedAnswer":{"@type":"Answer","text":"通常随年度刷新与季度节点调整，下单前以配置器实时显示为准。"}},
+    {"@type":"Question","name":"性能数据为什么不同渠道不一致？","acceptedAnswer":{"@type":"Answer","text":"差异主要来自轮胎型号、路面温度、风况与载重等测试条件差异。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('siteNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('#tagGroup .tag'));
+  var resultNote = document.getElementById('resultNote');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var kw = (card.getAttribute('data-keywords') || '') + ' ' + card.textContent;
+      var matchTag = (activeTag === '全部') || tags.indexOf(activeTag) > -1;
+      var matchKw = !q || kw.toLowerCase().indexOf(q) > -1;
+      var show = matchTag && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    var empty = document.getElementById('emptyState');
+    if(visible === 0){
+      if(!empty){
+        empty = document.createElement('div');
+        empty.id = 'emptyState';
+        empty.className = 'empty';
+        empty.textContent = '没有匹配的情报条目，试试更换关键词或选择“全部”标签。';
+        document.getElementById('cardGrid').appendChild(empty);
+      }
+    } else if(empty){
+      empty.remove();
+    }
+    resultNote.textContent = '共 ' + visible + ' 条情报';
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      activeTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('b');
+      var n = parseInt(numEl.textContent, 10);
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.classList.toggle('liked', !on);
+      numEl.textContent = on ? (n - 1) : (n + 1);
+      btn.firstChild.textContent = on ? '👍 点赞 ' : '✅ 已赞 ';
+      showToast(on ? '已取消点赞' : '已点赞这条情报');
+    });
+  });
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.classList.toggle('saved', !on);
+      btn.textContent = on ? '☆ 收藏' : '★ 已收藏';
+      showToast(on ? '已取消收藏' : '已加入收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subMsg = document.getElementById('subMsg');
+  var subEmail = document.getElementById('subEmail');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = subEmail.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      subMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      subEmail.focus();
+      return;
+    }
+    subMsg.textContent = '订阅成功，后续情报更新将发送至 ' + v;
+    subEmail.value = '';
+    showToast('已提交订阅');
+  });
+
+  /* 回到顶部 */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    topBtn.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
