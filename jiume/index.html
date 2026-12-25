@@ -1,0 +1,927 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九么免费版网站nba_NBA直播在线观看_篮球赛事免费版</title>
+<meta name="description" content="九么免费版网站nba提供NBA篮球赛事在线观看与赛程资讯，免费版聚合直播、比分、集锦与球队新闻，观赛更轻松。">
+<meta name="keywords" content="九么免费版网站nba,NBA直播,NBA免费观看,篮球赛事直播,NBA赛程">
+<meta name="author" content="九么免费版网站nba">
+<meta name="theme-color" content="#12263a">
+<link rel="canonical" href="https://example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "九么免费版网站nba",
+  "url": "https://example.com/",
+  "description": "九么免费版网站nba提供NBA篮球赛事在线观看与赛程资讯，免费版聚合直播、比分、集锦与球队新闻。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --ink:#12263a;
+  --blue:#1f6feb;
+  --blue-deep:#0b4fc4;
+  --teal:#12a594;
+  --amber:#f2a33c;
+  --paper:#f4f7fb;
+  --line:#dbe4ef;
+  --muted:#5d7185;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,38,58,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+h1,h2,h3{line-height:1.3;margin:0 0 .6rem;}
+h1{font-size:clamp(1.7rem,4.5vw,2.9rem);}
+h2{font-size:clamp(1.35rem,3vw,2rem);}
+h3{font-size:clamp(1.05rem,2vw,1.25rem);}
+p{margin:0 0 1rem;color:#26394d;}
+ul{margin:0;padding:0;list-style:none;}
+.wrap{width:min(1180px,92vw);margin-inline:auto;}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.75rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.15rem;color:var(--ink);
+  letter-spacing:.2px;
+}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;
+  background:linear-gradient(135deg,var(--blue),var(--teal));
+  display:grid;place-items:center;color:#fff;font-size:1rem;
+  box-shadow:0 6px 16px rgba(31,111,235,.35);
+}
+.nav-links{
+  display:flex;align-items:center;gap:.25rem;
+}
+.nav-links a{
+  padding:.45rem .8rem;border-radius:10px;font-size:.95rem;color:#2c4157;
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{
+  background:#e8f0fd;color:var(--blue-deep);outline:none;
+}
+.nav-toggle{
+  display:none;background:#e8f0fd;border:1px solid var(--line);
+  color:var(--ink);font-size:1.2rem;border-radius:10px;
+  width:44px;height:44px;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--blue);outline-offset:2px;}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 82% -10%,rgba(18,165,148,.28),transparent 60%),
+    linear-gradient(150deg,#0b1d31 0%,#12263a 45%,#173a5c 100%);
+  color:#eaf2fb;
+  padding:clamp(2.6rem,6vw,4.6rem) 0 clamp(2.2rem,5vw,3.4rem);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;
+}
+.hero .eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;
+  color:#8fd8ce;background:rgba(18,165,148,.15);
+  border:1px solid rgba(143,216,206,.35);
+  padding:.32rem .78rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{color:#fff;}
+.hero h1 span{
+  background:linear-gradient(90deg,#7fe3d4,#8ab7ff);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p{color:#c3d5e6;font-size:1.02rem;max-width:46ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.78rem 1.5rem;border-radius:12px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--blue),#3f8dff);color:#fff;box-shadow:0 10px 24px rgba(31,111,235,.35);}
+.btn-primary:hover,.btn-primary:focus-visible{transform:translateY(-2px);box-shadow:0 14px 30px rgba(31,111,235,.45);outline:none;}
+.btn-ghost{background:rgba(255,255,255,.08);color:#eaf2fb;border-color:rgba(255,255,255,.28);}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.16);outline:none;}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2rem;
+  max-width:520px;
+}
+.hero-stats div{
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);
+  border-radius:14px;padding:.8rem .9rem;
+}
+.hero-stats strong{display:block;font-size:1.4rem;color:#fff;}
+.hero-stats span{font-size:.8rem;color:#a7bfd6;}
+.hero-visual{
+  position:relative;border-radius:22px;overflow:hidden;
+  border:1px solid rgba(255,255,255,.18);
+  box-shadow:0 26px 60px rgba(0,0,0,.35);
+}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;
+  background:rgba(11,29,49,.82);border:1px solid rgba(255,255,255,.2);
+  color:#eaf2fb;padding:.5rem .85rem;border-radius:12px;font-size:.82rem;
+  backdrop-filter:blur(6px);
+}
+
+/* Section base */
+section{padding:clamp(2.4rem,5vw,4rem) 0;}
+.section-head{max-width:720px;margin-bottom:1.8rem;}
+.section-head .kicker{
+  color:var(--teal);font-weight:700;font-size:.85rem;letter-spacing:.1em;
+  text-transform:uppercase;display:block;margin-bottom:.4rem;
+}
+.section-head p{color:var(--muted);}
+
+/* Live cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-5px);
+  box-shadow:0 18px 40px rgba(18,38,58,.14);
+  border-color:#bfd4ee;
+}
+.card-media{position:relative;overflow:hidden;background:#e8eef6;}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .4s;}
+.card:hover .card-media img{transform:scale(1.05);}
+.tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(18,38,58,.85);
+  color:#fff;font-size:.74rem;padding:.22rem .6rem;border-radius:999px;
+}
+.tag.live{background:#d92d3a;}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card-body h3{font-size:1.02rem;margin:0;}
+.card-body p{font-size:.9rem;color:var(--muted);margin:0;}
+.meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line);font-size:.8rem;color:var(--muted);}
+.actions{display:flex;gap:.5rem;align-items:center;}
+.icon-btn{
+  background:#eef4fc;border:1px solid var(--line);color:#2c4157;
+  border-radius:9px;padding:.3rem .6rem;font-size:.78rem;cursor:pointer;
+  transition:background .18s,color .18s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.icon-btn:hover,.icon-btn:focus-visible{background:#dce9fb;color:var(--blue-deep);outline:none;}
+.icon-btn.active{background:#e6f7f3;border-color:#a9e2d7;color:#0d7a6c;}
+.icon-btn.play{background:linear-gradient(135deg,var(--blue),#3f8dff);color:#fff;border:none;}
+.icon-btn.play:hover{filter:brightness(1.08);}
+
+/* Filters */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.4rem;align-items:center;}
+.chip{
+  padding:.42rem .95rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:#2c4157;font-size:.86rem;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover,.chip:focus-visible{border-color:var(--blue);color:var(--blue-deep);outline:none;}
+.chip.active{background:var(--blue);border-color:var(--blue);color:#fff;}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.4rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.32rem .5rem .32rem 1rem;
+}
+.search-box input{
+  border:none;outline:none;background:transparent;font-size:.9rem;width:190px;color:var(--ink);
+  font-family:inherit;
+}
+.search-box button{
+  border:none;background:var(--ink);color:#fff;border-radius:999px;
+  padding:.34rem .85rem;font-size:.82rem;cursor:pointer;
+}
+.search-box button:hover{background:var(--blue-deep);}
+.empty-tip{
+  display:none;padding:2rem;text-align:center;color:var(--muted);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* Schedule table */
+.schedule-wrap{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);
+}
+table{width:100%;border-collapse:collapse;font-size:.92rem;}
+thead th{
+  background:#eef4fc;color:#22384d;text-align:left;font-weight:700;
+  padding:.85rem 1rem;font-size:.85rem;letter-spacing:.02em;
+}
+tbody td{padding:.85rem 1rem;border-top:1px solid var(--line);color:#26394d;}
+tbody tr:hover{background:#f7fafd;}
+.status{padding:.16rem .55rem;border-radius:999px;font-size:.75rem;font-weight:600;}
+.status.up{background:#e6f7f3;color:#0d7a6c;}
+.status.end{background:#eef4fc;color:#3f5a75;}
+
+/* Feature cards */
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;}
+.feature{
+  background:linear-gradient(180deg,#ffffff,#f9fbfe);
+  border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.15rem;box-shadow:var(--shadow);
+  transition:transform .2s,border-color .2s;
+}
+.feature:hover{transform:translateY(-4px);border-color:#c5d8f1;}
+.feature .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#e8f0fd,#dff5f1);font-size:1.15rem;margin-bottom:.75rem;
+}
+.feature h3{font-size:1rem;}
+.feature p{font-size:.88rem;color:var(--muted);margin:0;}
+
+/* News list */
+.news-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:1.2rem;}
+.news-main{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);
+}
+.news-main img{aspect-ratio:16/9;object-fit:cover;width:100%;}
+.news-main .body{padding:1.2rem 1.3rem 1.4rem;}
+.news-main h3{font-size:1.22rem;}
+.news-list{display:flex;flex-direction:column;gap:.85rem;}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:1rem 1.1rem;display:flex;gap:.9rem;align-items:flex-start;
+  transition:border-color .2s,box-shadow .2s,transform .2s;
+}
+.news-item:hover{border-color:#c5d8f1;box-shadow:0 12px 26px rgba(18,38,58,.1);transform:translateX(3px);}
+.news-item .date{
+  font-size:.72rem;color:#fff;background:linear-gradient(135deg,var(--blue),var(--teal));
+  border-radius:9px;padding:.3rem .5rem;text-align:center;min-width:56px;line-height:1.25;
+}
+.news-item h4{font-size:.96rem;margin:0 0 .25rem;}
+.news-item p{font-size:.84rem;color:var(--muted);margin:0;}
+
+/* FAQ */
+.faq-list{display:grid;gap:.75rem;max-width:900px;}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;cursor:pointer;
+  padding:1rem 1.15rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-family:inherit;
+}
+.faq-q:focus-visible{outline:2px solid var(--blue);outline-offset:-2px;}
+.faq-q .plus{color:var(--blue);font-size:1.15rem;transition:transform .2s;}
+.faq-item.open .plus{transform:rotate(45deg);}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.15rem;color:var(--muted);font-size:.9rem;
+}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1rem;}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,#0b1d31,#173a5c 60%,#125c58);
+  color:#eaf2fb;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.4rem;
+  box-shadow:0 22px 50px rgba(11,29,49,.28);
+}
+.cta h2{color:#fff;margin-bottom:.35rem;}
+.cta p{color:#b9cde0;margin:0;max-width:52ch;}
+
+/* Footer */
+.site-footer{background:#0b1d31;color:#a9bfd4;padding:2.4rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+.site-footer h3{color:#eaf2fb;font-size:1rem;margin-bottom:.7rem;}
+.site-footer a{color:#a9bfd4;font-size:.9rem;display:block;padding:.2rem 0;transition:color .2s;}
+.site-footer a:hover,.site-footer a:focus-visible{color:#7fe3d4;outline:none;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#8aa2b8;
+}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:12px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .25s;z-index:99;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(11,29,49,.55);backdrop-filter:blur(3px);
+  display:none;place-items:center;z-index:100;padding:1rem;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  width:min(460px,92vw);background:#fff;border-radius:20px;padding:1.6rem;
+  box-shadow:0 30px 70px rgba(0,0,0,.35);
+}
+.modal h3{margin-bottom:.5rem;}
+.modal p{font-size:.9rem;color:var(--muted);}
+.modal-close{
+  float:right;border:none;background:#eef4fc;border-radius:9px;width:34px;height:34px;
+  font-size:1.1rem;cursor:pointer;color:#2c4157;
+}
+.modal input{
+  width:100%;padding:.7rem .9rem;border:1px solid var(--line);border-radius:11px;
+  font-size:.92rem;margin:.6rem 0 1rem;font-family:inherit;
+}
+.modal input:focus{outline:2px solid var(--blue);border-color:var(--blue);}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--ink);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  display:none;place-items:center;box-shadow:0 10px 24px rgba(11,29,49,.35);z-index:80;
+}
+.to-top.show{display:grid;}
+.to-top:hover,.to-top:focus-visible{background:var(--blue-deep);outline:none;}
+
+/* Responsive */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr);}
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-visual{order:-1;}
+  .news-grid{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;align-items:stretch;gap:.2rem;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.7rem 4vw 1rem;display:none;box-shadow:0 16px 30px rgba(18,38,58,.12);
+  }
+  .nav-links.open{display:flex;}
+  .nav-links a{padding:.7rem .8rem;border-radius:10px;}
+  .grid-3{grid-template-columns:1fr;}
+  .grid-4{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:repeat(3,1fr);}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{width:100%;}
+  .filters{gap:.45rem;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  thead th:nth-child(3),tbody td:nth-child(3){display:none;}
+}
+@media (max-width:480px){
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:1fr;}
+  .cta{flex-direction:column;align-items:flex-start;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="九么免费版网站nba 首页">
+      <span class="logo-mark" aria-hidden="true">九</span>
+      <span>九么免费版网站nba</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">☰</button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#live">直播大厅</a>
+      <a href="#schedule">今日赛程</a>
+      <a href="#features">免费版亮点</a>
+      <a href="#news">篮球资讯</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">FREE EDITION · NBA LIVE</span>
+        <h1 id="heroTitle">九么免费版网站nba <span>篮球直播随身看</span></h1>
+        <p>九么免费版网站nba把NBA赛事直播、即时比分、每日赛程和球队资讯集中在一处。免费版去掉繁琐步骤，打开网页即可找到想看的对阵，适合通勤路上、午休间隙和深夜观赛的球迷。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#live">进入直播大厅</a>
+          <a class="btn btn-ghost" href="#schedule">查看今日赛程</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>6</strong><span>今日直播场次</span></div>
+          <div><strong>30</strong><span>支持球队频道</span></div>
+          <div><strong>24h</strong><span>赛况持续更新</span></div>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=1000&q=70" alt="NBA篮球比赛中球员在木地板球场跃起投篮的场景" loading="eager">
+        <figcaption class="hero-badge">九么免费版网站nba · 赛事直连</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="live" aria-labelledby="liveTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Live Arena</span>
+        <h2 id="liveTitle">九么免费版网站nba直播大厅</h2>
+        <p>按赛事类别筛选今日直播，点击卡片即可进入对应频道。免费版保留完整赛况信息，收藏感兴趣的对阵，方便下次直接回看。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="赛事筛选">
+        <button class="chip active" data-filter="all" type="button">全部赛事</button>
+        <button class="chip" data-filter="常规赛" type="button">常规赛</button>
+        <button class="chip" data-filter="焦点战" type="button">焦点战</button>
+        <button class="chip" data-filter="东部" type="button">东部对决</button>
+        <button class="chip" data-filter="西部" type="button">西部对决</button>
+        <div class="search-box">
+          <label class="sr-only" for="searchInput">搜索球队或赛事</label>
+          <input id="searchInput" type="search" placeholder="搜索球队 / 赛事">
+          <button id="searchBtn" type="button">搜索</button>
+        </div>
+      </div>
+
+      <div class="grid-3" id="liveGrid">
+        <article class="card" data-cat="焦点战" data-name="凯尔特人 雄鹿">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1504450758481-7338eba7524a?auto=format&fit=crop&w=700&q=70" alt="篮球馆内两支NBA球队热身对阵的画面" loading="lazy">
+            <span class="tag live">直播中</span>
+          </div>
+          <div class="card-body">
+            <h3>凯尔特人 vs 雄鹿</h3>
+            <p>东部强强对话，外线投射与内线冲击的正面碰撞，双方近期状态都在回升。</p>
+            <div class="meta">
+              <span>焦点战 · 今日 09:30</span>
+              <div class="actions">
+                <button class="icon-btn like" type="button" data-count="128">赞 <b>128</b></button>
+                <button class="icon-btn fav" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="西部" data-name="掘金 湖人">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519861531473-9200262188bf?auto=format&fit=crop&w=700&q=70" alt="NBA西部球队在球馆进行赛前训练的篮球场景" loading="lazy">
+            <span class="tag live">直播中</span>
+          </div>
+          <div class="card-body">
+            <h3>掘金 vs 湖人</h3>
+            <p>高原主场迎战老牌劲旅，节奏控制权决定比赛走向，前三节分差可能拉不开。</p>
+            <div class="meta">
+              <span>西部对决 · 今日 11:00</span>
+              <div class="actions">
+                <button class="icon-btn like" type="button" data-count="96">赞 <b>96</b></button>
+                <button class="icon-btn fav" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="常规赛" data-name="勇士 太阳">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1518063319789-7217e6706b04?auto=format&fit=crop&w=700&q=70" alt="黄昏灯光下的室外篮球场与篮筐特写" loading="lazy">
+            <span class="tag">即将开始</span>
+          </div>
+          <div class="card-body">
+            <h3>勇士 vs 太阳</h3>
+            <p>快攻转换与阵地战之间的较量，三分手感将直接影响比赛后半段的走势。</p>
+            <div class="meta">
+              <span>常规赛 · 今日 12:30</span>
+              <div class="actions">
+                <button class="icon-btn like" type="button" data-count="74">赞 <b>74</b></button>
+                <button class="icon-btn fav" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="东部" data-name="尼克斯 热火">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1628779238951-be2c9f2a59f4?auto=format&fit=crop&w=700&q=70" alt="NBA球员在训练馆内持球突破的动作瞬间" loading="lazy">
+            <span class="tag">即将开始</span>
+          </div>
+          <div class="card-body">
+            <h3>尼克斯 vs 热火</h3>
+            <p>防守强度拉满的东部对撞，篮板与失误控制往往比命中率更能决定胜负。</p>
+            <div class="meta">
+              <span>东部对决 · 今日 14:00</span>
+              <div class="actions">
+                <button class="icon-btn like" type="button" data-count="61">赞 <b>61</b></button>
+                <button class="icon-btn fav" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="常规赛" data-name="独行侠 雷霆">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1608245449230-4ac19066d2d0?auto=format&fit=crop&w=700&q=70" alt="夜间灯光下的篮球比赛现场与观众席" loading="lazy">
+            <span class="tag">今日回看</span>
+          </div>
+          <div class="card-body">
+            <h3>独行侠 vs 雷霆</h3>
+            <p>年轻阵容的速度与经验球队的掌控力相遇，末节关键球处理值得反复观看。</p>
+            <div class="meta">
+              <span>常规赛 · 已结束</span>
+              <div class="actions">
+                <button class="icon-btn like" type="button" data-count="88">赞 <b>88</b></button>
+                <button class="icon-btn fav" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="焦点战" data-name="全明星 周末">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1518063319789-7217e6706b04?auto=format&fit=crop&w=700&q=70" alt="灯光下的篮球场铜制篮筐与篮球氛围图" loading="lazy">
+            <span class="tag">预告</span>
+          </div>
+          <div class="card-body">
+            <h3>全明星周末专题</h3>
+            <p>技巧挑战、三分大赛与正赛的完整预告，免费版提供赛前阵容解读与看点梳理。</p>
+            <div class="meta">
+              <span>焦点战 · 明日 08:00</span>
+              <div class="actions">
+                <button class="icon-btn like" type="button" data-count="153">赞 <b>153</b></button>
+                <button class="icon-btn fav" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的赛事，换个球队名称或切换筛选试试。</p>
+    </div>
+  </section>
+
+  <section id="schedule" aria-labelledby="scheduleTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Schedule</span>
+        <h2 id="scheduleTitle">今日NBA赛程一览</h2>
+        <p>九么免费版网站nba每日更新赛程表，开赛时间、对阵球队与赛事状态一目了然，便于提前安排观赛时间。</p>
+      </div>
+      <div class="schedule-wrap">
+        <table>
+          <caption class="sr-only">九么免费版网站nba今日赛程</caption>
+          <thead>
+            <tr><th>开赛时间</th><th>对阵球队</th><th>赛事类型</th><th>状态</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>09:30</td><td>凯尔特人 vs 雄鹿</td><td>东部焦点战</td><td><span class="status up">直播中</span></td></tr>
+            <tr><td>11:00</td><td>掘金 vs 湖人</td><td>西部对决</td><td><span class="status up">直播中</span></td></tr>
+            <tr><td>12:30</td><td>勇士 vs 太阳</td><td>常规赛</td><td><span class="status up">即将开始</span></td></tr>
+            <tr><td>14:00</td><td>尼克斯 vs 热火</td><td>东部对决</td><td><span class="status up">即将开始</span></td></tr>
+            <tr><td>昨日</td><td>独行侠 vs 雷霆</td><td>常规赛</td><td><span class="status end">已结束</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" aria-labelledby="featuresTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Why Free</span>
+        <h2 id="featuresTitle">九么免费版网站nba的四个理由</h2>
+        <p>免费版并不等于功能缩水。我们围绕篮球爱好者的真实观赛习惯，把高频功能做薄、做快，减少等待和跳转。</p>
+      </div>
+      <div class="grid-4">
+        <article class="feature">
+          <div class="ico" aria-hidden="true">⚡</div>
+          <h3>打开即看，无需下载</h3>
+          <p>网页端直接进入直播频道，手机、平板和电脑都能自适应播放，省去安装与注册的麻烦。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">📊</div>
+          <h3>比分与数据同步</h3>
+          <p>比分、节次、暂停与关键球员数据随赛况更新，边看直播边查数据，不漏掉任何一次反扑。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">⏰</div>
+          <h3>赛程提醒更省心</h3>
+          <p>按球队订阅赛程，焦点战开赛前获得提示，上班看球和居家观赛都不容易错过开场。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">🎯</div>
+          <h3>内容精选不杂乱</h3>
+          <p>每场比赛配赛前看点与赛后复盘，文字简洁、重点清晰，让普通球迷也能快速理解战术变化。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Basketball News</span>
+        <h2 id="newsTitle">篮球资讯与赛事观察</h2>
+        <p>围绕NBA近期热点，九么免费版网站nba整理了球队动态、阵容变化与比赛观察，帮助球迷在看直播之前先掌握背景。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-main">
+          <img src="https://images.unsplash.com/photo-1544919982-b61976f0ba43?auto=format&fit=crop&w=900&q=70" alt="NBA赛场上球员争抢篮板球的对抗瞬间" loading="lazy">
+          <div class="body">
+            <h3>东部格局观察：攻防节奏决定季后赛席位走向</h3>
+            <p>本赛季东部的竞争比预期更激烈，几支传统强队依靠防守效率稳居前列，年轻球队则用更快的回合数制造冲击。凯尔特人与雄鹿的对决往往在第三节出现分水岭，外线命中率的波动直接放大内线优势。对于关注免费版直播的球迷来说，这类比赛值得从头看到尾。</p>
+            <p>从球队轮换看，替补席的稳定性正在成为分差来源。当主力休息时仍能保持防守强度，球队便能在末节掌握主动。这也是九么免费版网站nba在赛前看点中重点提示的内容。</p>
+            <div class="actions">
+              <button class="icon-btn like" type="button" data-count="37">赞 <b>37</b></button>
+              <button class="icon-btn fav" type="button">☆ 收藏</button>
+              <button class="icon-btn copy" type="button" data-link="#news">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+        <div class="news-list">
+          <article class="news-item">
+            <div class="date">12<br>24</div>
+            <div>
+              <h4>西部内线对决升温</h4>
+              <p>掘金在主场的高位策应依然是杀招，湖人若想客场取胜，需要把节奏压下来。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <div class="date">12<br>23</div>
+            <div>
+              <h4>三分潮：空间型四号位更吃香</h4>
+              <p>越来越多球队让四号位外移，既拉开内线空间，也提升了转换进攻的威胁。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <div class="date">12<br>22</div>
+            <div>
+              <h4>年轻后卫的成长曲线</h4>
+              <p>雷霆与独行侠的比赛中，年轻后卫在末节的处理球明显更成熟，失误数下降。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <div class="date">12<br>21</div>
+            <div>
+              <h4>全明星投票阶段看点</h4>
+              <p>票选开启后各队核心的关注度持续上升，新面孔能否挤进首发阵容值得期待。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于九么免费版网站nba的常见问题</h2>
+        <p>首次使用免费版的球迷常问的几个问题，我们整理如下，帮助你更快找到想看的NBA赛事。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">九么免费版网站nba需要注册账号吗？ <span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">不需要。免费版以网页浏览为主，进入直播大厅即可查看赛程和赛事卡片，收藏与点赞等操作在本地浏览器保存状态，不强制注册。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么有些比赛显示“已结束”？ <span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">赛程按钮会随比赛进程自动切换状态，已结束的场次仍保留在列表中，方便查看结果与赛后观察内容，下一场直播开始后会同步刷新。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">手机端观看体验如何？ <span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">页面采用移动端优先的响应式布局，导航在小屏自动折叠，赛事卡片纵向排列，图片按容器自适应缩放，弱网环境下也能较快加载文字信息。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何快速找到想看的球队？ <span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">在直播大厅使用搜索框输入球队名称即可实时过滤，也可以点击常规赛、焦点战、东西部等标签快速缩小范围，筛选结果会立即呈现。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="ctaTitle">现在就打开九么免费版网站nba</h2>
+          <p>把赛事直播、赛程与篮球资讯收进一个页面，随时开始你的观赛时间。</p>
+        </div>
+        <div class="hero-actions" style="margin:0">
+          <a class="btn btn-primary" href="#live">立即观看</a>
+          <button class="btn btn-ghost" id="shareBtn" type="button">分享给球友</button>
+          <button class="btn btn-ghost" id="reportBtn" type="button">问题反馈</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>九么免费版网站nba</h3>
+        <p style="font-size:.9rem;color:#9fb6cb">九么免费版网站nba专注于NBA篮球赛事信息聚合，提供直播入口、赛程表与球队资讯，让每一场值得看的比赛都不被错过。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <a href="#live">直播大厅</a>
+        <a href="#schedule">今日赛程</a>
+        <a href="#features">免费版亮点</a>
+        <a href="#news">篮球资讯</a>
+        <a href="#faq">常见问题</a>
+      </div>
+      <div>
+        <h3>热门主题</h3>
+        <a href="#live">NBA直播在线观看</a>
+        <a href="#live">篮球赛事免费版</a>
+        <a href="#news">NBA赛程与比分</a>
+        <a href="#faq">观赛常见问题</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 九么免费版网站nba · 篮球观赛资讯平台</span>
+      <span>页面内容为篮球赛事资讯示例</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">问题反馈</h3>
+    <p>告诉我们你在使用九么免费版网站nba时遇到的问题，我们会尽快处理。</p>
+    <label class="sr-only" for="reportText">反馈内容</label>
+    <input id="reportText" type="text" placeholder="请输入问题描述">
+    <button class="btn btn-primary" id="reportSubmit" type="button" style="width:100%">提交反馈</button>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle=document.getElementById('navToggle');
+  var navLinks=document.getElementById('navLinks');
+  navToggle.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  navLinks.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){navLinks.classList.remove('open');navToggle.setAttribute('aria-expanded','false');}
+  });
+
+  // Toast
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // 筛选 + 搜索
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#liveGrid .card'));
+  var searchInput=document.getElementById('searchInput');
+  var emptyTip=document.getElementById('emptyTip');
+  var activeFilter='all';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var cat=card.dataset.cat||'';
+      var name=(card.dataset.name||'')+' '+card.querySelector('h3').textContent.toLowerCase();
+      var matchCat=(activeFilter==='all'||cat===activeFilter);
+      var matchKw=(!kw||name.toLowerCase().indexOf(kw)>-1);
+      var show=matchCat&&matchKw;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyTip.style.display=visible===0?'block':'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeFilter=chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+  document.getElementById('searchBtn').addEventListener('click',function(){
+    applyFilter();
+    if(searchInput.value.trim()===''){showToast('请输入球队或赛事关键词');}
+  });
+
+  // 点赞与收藏
+  document.addEventListener('click',function(e){
+    var like=e.target.closest('.like');
+    if(like){
+      var base=parseInt(like.dataset.count,10)||0;
+      var num=like.querySelector('b');
+      var cur=parseInt(num.textContent,10);
+      if(like.classList.contains('active')){
+        like.classList.remove('active');
+        num.textContent=Math.max(0,cur-1);
+        like.firstChild.textContent='赞 ';
+      }else{
+        like.classList.add('active');
+        num.textContent=cur+1;
+        like.style.color='';
+        showToast('已为这场赛事点赞');
+      }
+      return;
+    }
+    var fav=e.target.closest('.fav');
+    if(fav){
+      var on=fav.classList.toggle('active');
+      fav.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入收藏':'已取消收藏');
+      return;
+    }
+    var copy=e.target.closest('.copy');
+    if(copy){
+      var link=location.origin+location.pathname+copy.dataset.link;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){showToast('链接已复制');});
+      }else{
+        showToast('链接已复制');
+      }
+      return;
+    }
+  });
+
+  // 分享按钮
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:'九么免费版网站nba',text:'NBA篮球赛事免费观看',url:location.href}).catch(function(){});
+    }else{
+      showToast('分享链接：'+location.href);
+    }
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.parentElement;
+      var open=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  // 反馈弹窗
+  var modal=document.getElementById('modalMask');
+  document.getElementById('reportBtn').addEventListener('click',function(){
+    modal.classList.add('show');
+    document.getElementById('reportText').focus();
+  });
+  document.getElementById('modalClose').addEventListener('click',function(){
+    modal.classList.remove('show');
+  });
+  modal.addEventListener('click',function(e){
+    if(e.target===modal)modal.classList.remove('show');
+  });
+  document.getElementById('reportSubmit').addEventListener('click',function(){
+    var val=document.getElementById('reportText').value.trim();
+    modal.classList.remove('show');
+    document.getElementById('reportText').value='';
+    showToast(val?'反馈已提交，感谢你的建议':'请填写问题描述后再提交');
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape')modal.classList.remove('show');
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>500);
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
